@@ -1,0 +1,7 @@
+ShopEasy Login Page
+
+Feature: User Login
+Status: In Development
+
+Purpose:
+Allow customers to log in to their accounts.
